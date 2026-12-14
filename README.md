@@ -263,11 +263,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [AIDA Cruises Scraper API](https://github.com/piloterr/aida-scraper)
 - [Auto Europe Scraper API](https://github.com/piloterr/autoeurope-scraper)
+- [Carnival Cruise Line Scraper API](https://github.com/piloterr/carnival-scraper)
+- [Celebrity Cruises Scraper API](https://github.com/piloterr/celebritycruises-scraper)
+- [Costa Cruises Scraper API](https://github.com/piloterr/costacrociere-scraper)
 - [Eventbrite Scraper API](https://github.com/piloterr/eventbrite-scraper)
-- [Expedia Scraper API](https://github.com/piloterr/expedia-scraper)
-- [TheFork Scraper API](https://github.com/piloterr/thefork-scraper)
-- [Yelp Scraper API](https://github.com/piloterr/yelp-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
