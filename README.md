@@ -14,7 +14,7 @@ Use it for price tracking, review and reputation monitoring, local market resear
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Maersk Tracking API](#maersk-tracking-api) | `/v2/maersk/tracking` | 2 | Track a Maersk container or BOL |
+| [Maersk Tracking API](#maersk-tracking-api) | `/v2/maersk/tracking` | 200 | Track a Maersk container or BOL |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Track a Maersk container or BOL: origin, destination, current milestone and full transport-plan events via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/maersk/tracking` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/maersk/tracking` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -231,7 +231,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/maersk/tracking` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/maersk/tracking` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Maersk API return?
 
