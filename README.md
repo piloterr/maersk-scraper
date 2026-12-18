@@ -8,13 +8,13 @@
 
 The **Piloterr Maersk Scraper API** lets you extract public data from Maersk as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Maersk Tracking API** — Track a Maersk container or BOL: origin, destination, current milestone and full transport-plan events via browser rendering.
+- **Maersk Tracking API** — Maersk tracking API: track a container or bill of lading, with origin, destination, current milestone and the full transport plan event timeline.
 
 Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Maersk Tracking API](#maersk-tracking-api) | `/v2/maersk/tracking` | 200 | Track a Maersk container or BOL |
+| [Maersk Tracking API](#maersk-tracking-api) | `/v2/maersk/tracking` | 200 | Maersk tracking API |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 ## Maersk Tracking API
 
-Track a Maersk container or BOL: origin, destination, current milestone and full transport-plan events via browser rendering.
+Maersk tracking API: track a container or bill of lading, with origin, destination, current milestone and the full transport plan event timeline.
 
 `GET | POST https://api.piloterr.com/v2/maersk/tracking` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
